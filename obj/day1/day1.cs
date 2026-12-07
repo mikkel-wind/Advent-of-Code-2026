@@ -7,7 +7,7 @@ public class Day1
         Dictionary<int, int > id = new Dictionary<int, int>();
         
 
-        using (StreamReader reader = new StreamReader("input")){
+        using (StreamReader reader = new StreamReader("id")){
             string line = reader.ReadLine();
             while (line != null){
             int number = int.Parse(line.Trim());
