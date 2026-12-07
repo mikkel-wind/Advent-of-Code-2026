@@ -1,0 +1,14 @@
+/home/mikkel/advent-of-code/1./obj/Debug/net10.0/1..GeneratedMSBuildEditorConfig.editorconfig
+/home/mikkel/advent-of-code/1./obj/Debug/net10.0/1..AssemblyInfoInputs.cache
+/home/mikkel/advent-of-code/1./obj/Debug/net10.0/1..AssemblyInfo.cs
+/home/mikkel/advent-of-code/1./obj/Debug/net10.0/1..csproj.CoreCompileInputs.cache
+/home/mikkel/advent-of-code/1./bin/Debug/net10.0/1.
+/home/mikkel/advent-of-code/1./bin/Debug/net10.0/1..deps.json
+/home/mikkel/advent-of-code/1./bin/Debug/net10.0/1..runtimeconfig.json
+/home/mikkel/advent-of-code/1./bin/Debug/net10.0/1..dll
+/home/mikkel/advent-of-code/1./bin/Debug/net10.0/1..pdb
+/home/mikkel/advent-of-code/1./obj/Debug/net10.0/1..dll
+/home/mikkel/advent-of-code/1./obj/Debug/net10.0/refint/1..dll
+/home/mikkel/advent-of-code/1./obj/Debug/net10.0/1..pdb
+/home/mikkel/advent-of-code/1./obj/Debug/net10.0/1..genruntimeconfig.cache
+/home/mikkel/advent-of-code/1./obj/Debug/net10.0/ref/1..dll
