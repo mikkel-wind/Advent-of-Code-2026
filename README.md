@@ -1,3 +1,3 @@
 # Description
 
-Each day will be markes as a class
+Each day will be marked as a class
