@@ -3,8 +3,8 @@ class Program{
 
     public static void Main(){
 
-        Day2 d2 = new Day2();
+        Day3 d3 = new Day3();
 
-        Console.WriteLine(d2.FurthestDistancePossible());
+        Console.WriteLine(d3.CountRotatedSquares());
     }
 }
